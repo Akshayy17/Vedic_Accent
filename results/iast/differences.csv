@@ -1,0 +1,41 @@
+system,minus,metric,difference,ci_low,ci_high
+BiLSTM + Morphology,BiLSTM,macro_f1,0.04560,0.03774,0.05352
+BiLSTM + Morphology,BiLSTM,unit_accuracy,0.02013,0.01907,0.02118
+BiLSTM + Morphology,BiLSTM,word_accuracy,0.10613,0.10176,0.11051
+BiLSTM + Morphology,BiLSTM,verse_accuracy,0.19471,0.17539,0.21475
+BiLSTM + Morphology,BiLSTM,wer,-0.02013,-0.02118,-0.01907
+BiLSTM + Morphology,BiLSTM,wer_words,-0.10625,-0.11057,-0.10185
+BiLSTM + Morphology,BiLSTM,cer,-0.01737,-0.01836,-0.01652
+BiLSTM + Morphology,BiLSTM,der,-0.13803,-0.14472,-0.13125
+BiLSTM + Grammar,BiLSTM + Morphology,macro_f1,0.00270,-0.00232,0.00737
+BiLSTM + Grammar,BiLSTM + Morphology,unit_accuracy,0.00037,-0.00006,0.00078
+BiLSTM + Grammar,BiLSTM + Morphology,word_accuracy,0.00190,0.00014,0.00358
+BiLSTM + Grammar,BiLSTM + Morphology,verse_accuracy,0.00865,-0.00148,0.01874
+BiLSTM + Grammar,BiLSTM + Morphology,wer,-0.00037,-0.00078,0.00006
+BiLSTM + Grammar,BiLSTM + Morphology,wer_words,-0.00185,-0.00359,-0.00014
+BiLSTM + Grammar,BiLSTM + Morphology,cer,-0.00037,-0.00068,0.00005
+BiLSTM + Grammar,BiLSTM + Morphology,der,-0.00053,-0.00234,0.00131
+BiLSTM + Grammar + Head,BiLSTM + Grammar,macro_f1,-0.00473,-0.00883,-0.00032
+BiLSTM + Grammar + Head,BiLSTM + Grammar,unit_accuracy,0.00037,0.00000,0.00082
+BiLSTM + Grammar + Head,BiLSTM + Grammar,word_accuracy,0.00063,-0.00096,0.00231
+BiLSTM + Grammar + Head,BiLSTM + Grammar,verse_accuracy,-0.00402,-0.01442,0.00621
+BiLSTM + Grammar + Head,BiLSTM + Grammar,wer,-0.00037,-0.00082,0.00000
+BiLSTM + Grammar + Head,BiLSTM + Grammar,wer_words,-0.00064,-0.00231,0.00096
+BiLSTM + Grammar + Head,BiLSTM + Grammar,cer,-0.00033,-0.00071,0.00000
+BiLSTM + Grammar + Head,BiLSTM + Grammar,der,-0.00123,-0.00339,0.00075
+BiLSTM + Grammar,BiLSTM,macro_f1,0.04830,0.04026,0.05587
+BiLSTM + Grammar,BiLSTM,unit_accuracy,0.02050,0.01948,0.02147
+BiLSTM + Grammar,BiLSTM,word_accuracy,0.10803,0.10368,0.11235
+BiLSTM + Grammar,BiLSTM,verse_accuracy,0.20337,0.18387,0.22390
+BiLSTM + Grammar,BiLSTM,wer,-0.02050,-0.02147,-0.01948
+BiLSTM + Grammar,BiLSTM,wer_words,-0.10810,-0.11242,-0.10378
+BiLSTM + Grammar,BiLSTM,cer,-0.01773,-0.01861,-0.01687
+BiLSTM + Grammar,BiLSTM,der,-0.13857,-0.14546,-0.13170
+ByT5-Sanskrit,BiLSTM + Grammar,macro_f1,0.00803,0.00028,0.01606
+ByT5-Sanskrit,BiLSTM + Grammar,unit_accuracy,0.00350,0.00261,0.00452
+ByT5-Sanskrit,BiLSTM + Grammar,word_accuracy,0.01557,0.00348,0.02335
+ByT5-Sanskrit,BiLSTM + Grammar,verse_accuracy,0.06923,0.04915,0.08962
+ByT5-Sanskrit,BiLSTM + Grammar,wer,0.05700,0.05256,0.06148
+ByT5-Sanskrit,BiLSTM + Grammar,wer_words,-0.01990,-0.02366,-0.01598
+ByT5-Sanskrit,BiLSTM + Grammar,cer,-0.00273,-0.00413,-0.00118
+ByT5-Sanskrit,BiLSTM + Grammar,der,-0.03077,-0.03465,-0.02697

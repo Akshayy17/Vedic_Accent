@@ -1,0 +1,15 @@
+words_in_group,words,system,minus,word_accuracy_or_difference,ci_low,ci_high
+with dependency label,4675,BiLSTM,,0.63850,,
+with dependency label,4675,BiLSTM + Morphology,,0.72813,,
+with dependency label,4675,BiLSTM + Grammar,,0.73376,,
+with dependency label,4675,BiLSTM + Grammar + Head,,0.73070,,
+with dependency label,4675,ByT5-Sanskrit,,0.80471,,
+with dependency label,4675,BiLSTM + Grammar,BiLSTM + Morphology,0.00563,-0.00159,0.01283
+with dependency label,4675,BiLSTM + Grammar + Head,BiLSTM + Morphology,0.00257,-0.00400,0.00886
+without dependency label,21172,BiLSTM,,0.63392,,
+without dependency label,21172,BiLSTM + Morphology,,0.72971,,
+without dependency label,21172,BiLSTM + Grammar,,0.72898,,
+without dependency label,21172,BiLSTM + Grammar + Head,,0.73274,,
+without dependency label,21172,ByT5-Sanskrit,,0.80181,,
+without dependency label,21172,BiLSTM + Grammar,BiLSTM + Morphology,-0.00072,-0.00383,0.00238
+without dependency label,21172,BiLSTM + Grammar + Head,BiLSTM + Morphology,0.00304,-0.00004,0.00605

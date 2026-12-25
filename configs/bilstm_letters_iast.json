@@ -1,0 +1,15 @@
+{
+  "script": "iast",
+  "features": [],
+  "use_head": false,
+  "training": {
+    "epochs": 30,
+    "batch_size": 32,
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "lr_decay_per_epoch": 0.95,
+    "word_loss_weight": 0.2,
+    "max_grad_norm": 1.0,
+    "patience": 8
+  }
+}

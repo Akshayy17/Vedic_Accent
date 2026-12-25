@@ -1,0 +1,3807 @@
+{
+ "grammar_helps": [
+  {
+   "stanza": "05.081.05",
+   "gold": [
+    "utéśiṣe",
+    "prasavásya",
+    "tvám",
+    "éka",
+    "íd",
+    "utá",
+    "pūṣā́",
+    "bhavasi",
+    "deva",
+    "yā́mabhiḥ",
+    "utédáṁ",
+    "víśvam",
+    "bhúvanaṁ",
+    "ví",
+    "rājasi",
+    "śyāvā́śvas",
+    "te",
+    "savita",
+    "stómam",
+    "ānaśe"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "utéśíṣe",
+      "result": "too many marks"
+     },
+     {
+      "word": "prasávásya",
+      "result": "too many marks"
+     },
+     {
+      "word": "tvám",
+      "result": "correct"
+     },
+     {
+      "word": "éka",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "pūṣā́",
+      "result": "correct"
+     },
+     {
+      "word": "bhávasi",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "devá",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "yā́mabhiḥ",
+      "result": "correct"
+     },
+     {
+      "word": "utédáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "víśvam",
+      "result": "correct"
+     },
+     {
+      "word": "bhúvanaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "rājasi",
+      "result": "correct"
+     },
+     {
+      "word": "śyā́vā́śvas",
+      "result": "too many marks"
+     },
+     {
+      "word": "té",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "savita",
+      "result": "correct"
+     },
+     {
+      "word": "stómam",
+      "result": "correct"
+     },
+     {
+      "word": "ānaśé",
+      "result": "mark on unmarked word"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "utéśiṣe",
+      "result": "correct"
+     },
+     {
+      "word": "prasavásya",
+      "result": "correct"
+     },
+     {
+      "word": "tvám",
+      "result": "correct"
+     },
+     {
+      "word": "éka",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "pūṣā́",
+      "result": "correct"
+     },
+     {
+      "word": "bhavasi",
+      "result": "correct"
+     },
+     {
+      "word": "deva",
+      "result": "correct"
+     },
+     {
+      "word": "yā́mabhiḥ",
+      "result": "correct"
+     },
+     {
+      "word": "utédáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "víśvam",
+      "result": "correct"
+     },
+     {
+      "word": "bhúvanaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "rājasi",
+      "result": "correct"
+     },
+     {
+      "word": "śyāvā́śvas",
+      "result": "correct"
+     },
+     {
+      "word": "te",
+      "result": "correct"
+     },
+     {
+      "word": "savita",
+      "result": "correct"
+     },
+     {
+      "word": "stómam",
+      "result": "correct"
+     },
+     {
+      "word": "ānaśe",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "utéśiṣe",
+      "result": "correct"
+     },
+     {
+      "word": "prasavásya",
+      "result": "correct"
+     },
+     {
+      "word": "tvám",
+      "result": "correct"
+     },
+     {
+      "word": "éka",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "pūṣā́",
+      "result": "correct"
+     },
+     {
+      "word": "bhavasi",
+      "result": "correct"
+     },
+     {
+      "word": "deva",
+      "result": "correct"
+     },
+     {
+      "word": "yā́mabhiḥ",
+      "result": "correct"
+     },
+     {
+      "word": "utédáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "víśvam",
+      "result": "correct"
+     },
+     {
+      "word": "bhúvanaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "rājasi",
+      "result": "correct"
+     },
+     {
+      "word": "śyāvā́śvas",
+      "result": "correct"
+     },
+     {
+      "word": "te",
+      "result": "correct"
+     },
+     {
+      "word": "savita",
+      "result": "correct"
+     },
+     {
+      "word": "stómam",
+      "result": "correct"
+     },
+     {
+      "word": "ānaśe",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 7,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "01.115.05",
+   "gold": [
+    "tán",
+    "mitrásya",
+    "váruṇasyābhicákṣe",
+    "sū́ryo",
+    "rūpáṁ",
+    "kr̥ṇute",
+    "dyór",
+    "upásthe",
+    "anantám",
+    "anyád",
+    "rúśad",
+    "asya",
+    "pā́jaḥ",
+    "kr̥ṣṇám",
+    "anyád",
+    "dharítaḥ",
+    "sám",
+    "bharanti"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "tán",
+      "result": "correct"
+     },
+     {
+      "word": "mitrásya",
+      "result": "correct"
+     },
+     {
+      "word": "váruṇasyā́bhicákṣe",
+      "result": "too many marks"
+     },
+     {
+      "word": "sū́ryo",
+      "result": "correct"
+     },
+     {
+      "word": "rūpáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṇute",
+      "result": "correct"
+     },
+     {
+      "word": "dyór",
+      "result": "correct"
+     },
+     {
+      "word": "upásthé",
+      "result": "too many marks"
+     },
+     {
+      "word": "ánantám",
+      "result": "too many marks"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "rúśád",
+      "result": "too many marks"
+     },
+     {
+      "word": "asyá",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "pā́jaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṣṇám",
+      "result": "correct"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "dhárítaḥ",
+      "result": "too many marks"
+     },
+     {
+      "word": "sám",
+      "result": "correct"
+     },
+     {
+      "word": "bharanti",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "tán",
+      "result": "correct"
+     },
+     {
+      "word": "mitrásya",
+      "result": "correct"
+     },
+     {
+      "word": "váruṇasyābhicákṣe",
+      "result": "correct"
+     },
+     {
+      "word": "sū́ryo",
+      "result": "correct"
+     },
+     {
+      "word": "rūpáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṇute",
+      "result": "correct"
+     },
+     {
+      "word": "dyór",
+      "result": "correct"
+     },
+     {
+      "word": "upásthe",
+      "result": "correct"
+     },
+     {
+      "word": "anantám",
+      "result": "correct"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "rúśad",
+      "result": "correct"
+     },
+     {
+      "word": "asya",
+      "result": "correct"
+     },
+     {
+      "word": "pā́jaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṣṇám",
+      "result": "correct"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "dharítaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sám",
+      "result": "correct"
+     },
+     {
+      "word": "bharanti",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "tán",
+      "result": "correct"
+     },
+     {
+      "word": "mitrásya",
+      "result": "correct"
+     },
+     {
+      "word": "váruṇasyābhicákṣe",
+      "result": "correct"
+     },
+     {
+      "word": "sū́ryo",
+      "result": "correct"
+     },
+     {
+      "word": "rūpáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṇute",
+      "result": "correct"
+     },
+     {
+      "word": "dyór",
+      "result": "correct"
+     },
+     {
+      "word": "upásthe",
+      "result": "correct"
+     },
+     {
+      "word": "anantám",
+      "result": "correct"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "rúśad",
+      "result": "correct"
+     },
+     {
+      "word": "asya",
+      "result": "correct"
+     },
+     {
+      "word": "pā́jaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kr̥ṣṇám",
+      "result": "correct"
+     },
+     {
+      "word": "anyád",
+      "result": "correct"
+     },
+     {
+      "word": "dharítaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sám",
+      "result": "correct"
+     },
+     {
+      "word": "bharanti",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 6,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "07.008.03",
+   "gold": [
+    "káyā",
+    "no",
+    "agne",
+    "ví",
+    "vasaḥ",
+    "suvr̥ktíṁ",
+    "kā́m",
+    "u",
+    "svadhā́m",
+    "r̥ṇavaḥ",
+    "śasyámānaḥ",
+    "kadā́",
+    "bhavema",
+    "pátayaḥ",
+    "sudatra",
+    "rāyó",
+    "vantā́ro",
+    "duṣṭárasya",
+    "sādhóḥ"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "káyā",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "vásaḥ",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "suvr̥ktíṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kā́m",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "svadhā́m",
+      "result": "correct"
+     },
+     {
+      "word": "r̥ṇávaḥ",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "śasyámānaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kádā́",
+      "result": "too many marks"
+     },
+     {
+      "word": "bhavema",
+      "result": "correct"
+     },
+     {
+      "word": "pátayaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sudátra",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "rā́yó",
+      "result": "too many marks"
+     },
+     {
+      "word": "vantā́ro",
+      "result": "correct"
+     },
+     {
+      "word": "duṣṭárasya",
+      "result": "correct"
+     },
+     {
+      "word": "sā́dhóḥ",
+      "result": "too many marks"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "káyā",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "vasaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "suvr̥ktíṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kā́m",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "svadhā́m",
+      "result": "correct"
+     },
+     {
+      "word": "r̥ṇavaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "śasyámānaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kadā́",
+      "result": "correct"
+     },
+     {
+      "word": "bhavema",
+      "result": "correct"
+     },
+     {
+      "word": "pátayaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sudatra",
+      "result": "correct"
+     },
+     {
+      "word": "rāyó",
+      "result": "correct"
+     },
+     {
+      "word": "vantā́ro",
+      "result": "correct"
+     },
+     {
+      "word": "duṣṭárasya",
+      "result": "correct"
+     },
+     {
+      "word": "sādhóḥ",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "káyā",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "ví",
+      "result": "correct"
+     },
+     {
+      "word": "vasaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "suvr̥ktíṁ",
+      "result": "correct"
+     },
+     {
+      "word": "kā́m",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "svadhā́m",
+      "result": "correct"
+     },
+     {
+      "word": "r̥ṇávaḥ",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "śasyámānaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "kadā́",
+      "result": "correct"
+     },
+     {
+      "word": "bhavema",
+      "result": "correct"
+     },
+     {
+      "word": "pátayaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sudátra",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "rāyó",
+      "result": "correct"
+     },
+     {
+      "word": "vantā́ro",
+      "result": "correct"
+     },
+     {
+      "word": "duṣṭárasya",
+      "result": "correct"
+     },
+     {
+      "word": "sādhóḥ",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 6,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 2
+   },
+   "both_wrong": 0
+  }
+ ],
+ "all_correct": [
+  {
+   "stanza": "07.035.08",
+   "gold": [
+    "śáṁ",
+    "naḥ",
+    "sū́rya",
+    "urucákṣā",
+    "úd",
+    "etu",
+    "śáṁ",
+    "naś",
+    "cátasraḥ",
+    "pradíśo",
+    "bhavantu",
+    "śáṁ",
+    "naḥ",
+    "párvatā",
+    "dhruváyo",
+    "bhavantu",
+    "śáṁ",
+    "naḥ",
+    "síndhavaḥ",
+    "śám",
+    "u",
+    "santv",
+    "ā́paḥ"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sū́rya",
+      "result": "correct"
+     },
+     {
+      "word": "urucákṣā",
+      "result": "correct"
+     },
+     {
+      "word": "úd",
+      "result": "correct"
+     },
+     {
+      "word": "etu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naś",
+      "result": "correct"
+     },
+     {
+      "word": "cátasraḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pradíśo",
+      "result": "correct"
+     },
+     {
+      "word": "bhavantu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "párvatā",
+      "result": "correct"
+     },
+     {
+      "word": "dhruváyo",
+      "result": "correct"
+     },
+     {
+      "word": "bhávantu",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "síndhavaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "śám",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "santv",
+      "result": "correct"
+     },
+     {
+      "word": "ā́paḥ",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sū́rya",
+      "result": "correct"
+     },
+     {
+      "word": "urucákṣā",
+      "result": "correct"
+     },
+     {
+      "word": "úd",
+      "result": "correct"
+     },
+     {
+      "word": "etu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naś",
+      "result": "correct"
+     },
+     {
+      "word": "cátasraḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pradíśo",
+      "result": "correct"
+     },
+     {
+      "word": "bhavantu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "párvatā",
+      "result": "correct"
+     },
+     {
+      "word": "dhruváyo",
+      "result": "correct"
+     },
+     {
+      "word": "bhavantu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "síndhavaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "śám",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "santv",
+      "result": "correct"
+     },
+     {
+      "word": "ā́paḥ",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "sū́rya",
+      "result": "correct"
+     },
+     {
+      "word": "urucákṣā",
+      "result": "correct"
+     },
+     {
+      "word": "úd",
+      "result": "correct"
+     },
+     {
+      "word": "etu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naś",
+      "result": "correct"
+     },
+     {
+      "word": "cátasraḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pradíśo",
+      "result": "correct"
+     },
+     {
+      "word": "bhavantu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "párvatā",
+      "result": "correct"
+     },
+     {
+      "word": "dhruváyo",
+      "result": "correct"
+     },
+     {
+      "word": "bhavantu",
+      "result": "correct"
+     },
+     {
+      "word": "śáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "naḥ",
+      "result": "correct"
+     },
+     {
+      "word": "síndhavaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "śám",
+      "result": "correct"
+     },
+     {
+      "word": "u",
+      "result": "correct"
+     },
+     {
+      "word": "santv",
+      "result": "correct"
+     },
+     {
+      "word": "ā́paḥ",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 1,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "01.148.04",
+   "gold": [
+    "purū́ṇi",
+    "dasmó",
+    "ní",
+    "riṇāti",
+    "jámbhair",
+    "ā́d",
+    "rocate",
+    "vána",
+    "ā́",
+    "vibhā́vā",
+    "ā́d",
+    "asya",
+    "vā́to",
+    "ánu",
+    "vāti",
+    "śocír",
+    "ástur",
+    "ná",
+    "śáryām",
+    "asanā́m",
+    "ánu",
+    "dyū́n"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "purū́ṇi",
+      "result": "correct"
+     },
+     {
+      "word": "dasmó",
+      "result": "correct"
+     },
+     {
+      "word": "ní",
+      "result": "correct"
+     },
+     {
+      "word": "riṇāti",
+      "result": "correct"
+     },
+     {
+      "word": "jámbhair",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "rocate",
+      "result": "correct"
+     },
+     {
+      "word": "vána",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "vibhā́vā",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "asya",
+      "result": "correct"
+     },
+     {
+      "word": "vā́to",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "vā́ti",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "śocír",
+      "result": "correct"
+     },
+     {
+      "word": "ástur",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śáryām",
+      "result": "correct"
+     },
+     {
+      "word": "asanā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "dyū́n",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "purū́ṇi",
+      "result": "correct"
+     },
+     {
+      "word": "dasmó",
+      "result": "correct"
+     },
+     {
+      "word": "ní",
+      "result": "correct"
+     },
+     {
+      "word": "riṇāti",
+      "result": "correct"
+     },
+     {
+      "word": "jámbhair",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "rocate",
+      "result": "correct"
+     },
+     {
+      "word": "vána",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "vibhā́vā",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "asya",
+      "result": "correct"
+     },
+     {
+      "word": "vā́to",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "vāti",
+      "result": "correct"
+     },
+     {
+      "word": "śocír",
+      "result": "correct"
+     },
+     {
+      "word": "ástur",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śáryām",
+      "result": "correct"
+     },
+     {
+      "word": "asanā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "dyū́n",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "purū́ṇi",
+      "result": "correct"
+     },
+     {
+      "word": "dasmó",
+      "result": "correct"
+     },
+     {
+      "word": "ní",
+      "result": "correct"
+     },
+     {
+      "word": "riṇāti",
+      "result": "correct"
+     },
+     {
+      "word": "jámbhair",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "rocate",
+      "result": "correct"
+     },
+     {
+      "word": "vána",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "vibhā́vā",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "asya",
+      "result": "correct"
+     },
+     {
+      "word": "vā́to",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "vāti",
+      "result": "correct"
+     },
+     {
+      "word": "śocír",
+      "result": "correct"
+     },
+     {
+      "word": "ástur",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śáryām",
+      "result": "correct"
+     },
+     {
+      "word": "asanā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ánu",
+      "result": "correct"
+     },
+     {
+      "word": "dyū́n",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 1,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "04.012.06",
+   "gold": [
+    "yáthā",
+    "ha",
+    "tyád",
+    "vasavo",
+    "gauryàṁ",
+    "cit",
+    "padí",
+    "ṣitā́m",
+    "ámuñcatā",
+    "yajatrāḥ",
+    "evó",
+    "ṣv",
+    "àsmán",
+    "muñcatā",
+    "vy",
+    "áṁhaḥ",
+    "prá",
+    "tāry",
+    "agne",
+    "prataráṁ",
+    "na",
+    "ā́yuḥ"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "yáthā",
+      "result": "correct"
+     },
+     {
+      "word": "ha",
+      "result": "correct"
+     },
+     {
+      "word": "tyád",
+      "result": "correct"
+     },
+     {
+      "word": "vásavo",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "gauryàṁ",
+      "result": "correct"
+     },
+     {
+      "word": "cit",
+      "result": "correct"
+     },
+     {
+      "word": "pádí",
+      "result": "too many marks"
+     },
+     {
+      "word": "ṣitā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ámuñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "yájatrāḥ",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "evó",
+      "result": "correct"
+     },
+     {
+      "word": "ṣv",
+      "result": "correct"
+     },
+     {
+      "word": "àsmán",
+      "result": "correct"
+     },
+     {
+      "word": "muñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "áṁhaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "prá",
+      "result": "correct"
+     },
+     {
+      "word": "tāry",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "prataráṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "ā́yuḥ",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "yáthā",
+      "result": "correct"
+     },
+     {
+      "word": "ha",
+      "result": "correct"
+     },
+     {
+      "word": "tyád",
+      "result": "correct"
+     },
+     {
+      "word": "vasavo",
+      "result": "correct"
+     },
+     {
+      "word": "gauryàṁ",
+      "result": "correct"
+     },
+     {
+      "word": "cit",
+      "result": "correct"
+     },
+     {
+      "word": "padí",
+      "result": "correct"
+     },
+     {
+      "word": "ṣitā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ámuñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "yajatrāḥ",
+      "result": "correct"
+     },
+     {
+      "word": "evó",
+      "result": "correct"
+     },
+     {
+      "word": "ṣv",
+      "result": "correct"
+     },
+     {
+      "word": "àsmán",
+      "result": "correct"
+     },
+     {
+      "word": "muñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "áṁhaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "prá",
+      "result": "correct"
+     },
+     {
+      "word": "tāry",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "prataráṁ",
+      "result": "correct"
+     },
+     {
+      "word": "na",
+      "result": "correct"
+     },
+     {
+      "word": "ā́yuḥ",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "yáthā",
+      "result": "correct"
+     },
+     {
+      "word": "ha",
+      "result": "correct"
+     },
+     {
+      "word": "tyád",
+      "result": "correct"
+     },
+     {
+      "word": "vasavo",
+      "result": "correct"
+     },
+     {
+      "word": "gauryàṁ",
+      "result": "correct"
+     },
+     {
+      "word": "cit",
+      "result": "correct"
+     },
+     {
+      "word": "padí",
+      "result": "correct"
+     },
+     {
+      "word": "ṣitā́m",
+      "result": "correct"
+     },
+     {
+      "word": "ámuñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "yajatrāḥ",
+      "result": "correct"
+     },
+     {
+      "word": "evó",
+      "result": "correct"
+     },
+     {
+      "word": "ṣv",
+      "result": "correct"
+     },
+     {
+      "word": "àsmán",
+      "result": "correct"
+     },
+     {
+      "word": "muñcatā",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "áṁhaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "prá",
+      "result": "correct"
+     },
+     {
+      "word": "tāry",
+      "result": "correct"
+     },
+     {
+      "word": "agne",
+      "result": "correct"
+     },
+     {
+      "word": "prataráṁ",
+      "result": "correct"
+     },
+     {
+      "word": "na",
+      "result": "correct"
+     },
+     {
+      "word": "ā́yuḥ",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 4,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  }
+ ],
+ "byt5_only": [
+  {
+   "stanza": "01.149.04",
+   "gold": [
+    "abhí",
+    "dvijánmā",
+    "trī́",
+    "rocanā́ni",
+    "víśvā",
+    "rájāṁsi",
+    "śuśucānó",
+    "asthāt",
+    "hótā",
+    "yájiṣṭho",
+    "apā́ṁ",
+    "sadhásthe"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "abhí",
+      "result": "correct"
+     },
+     {
+      "word": "dvijánmā",
+      "result": "correct"
+     },
+     {
+      "word": "trī́",
+      "result": "correct"
+     },
+     {
+      "word": "rocanā́ni",
+      "result": "correct"
+     },
+     {
+      "word": "víśvā",
+      "result": "correct"
+     },
+     {
+      "word": "rájāṁsi",
+      "result": "correct"
+     },
+     {
+      "word": "śuśucānó",
+      "result": "correct"
+     },
+     {
+      "word": "asthāt",
+      "result": "correct"
+     },
+     {
+      "word": "hótā",
+      "result": "correct"
+     },
+     {
+      "word": "yájiṣṭho",
+      "result": "correct"
+     },
+     {
+      "word": "apā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "sadhásthe",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "abhí",
+      "result": "correct"
+     },
+     {
+      "word": "dvijánmā",
+      "result": "correct"
+     },
+     {
+      "word": "trī́",
+      "result": "correct"
+     },
+     {
+      "word": "rócanāni",
+      "result": "wrong place"
+     },
+     {
+      "word": "víśvā́",
+      "result": "too many marks"
+     },
+     {
+      "word": "rájāṁsi",
+      "result": "correct"
+     },
+     {
+      "word": "śuśucāno",
+      "result": "all marks missing"
+     },
+     {
+      "word": "asthā́t",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "hótā́",
+      "result": "too many marks"
+     },
+     {
+      "word": "yájiṣṭhó",
+      "result": "too many marks"
+     },
+     {
+      "word": "ápā́ṁ",
+      "result": "too many marks"
+     },
+     {
+      "word": "sadhasthe",
+      "result": "all marks missing"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "abhí",
+      "result": "correct"
+     },
+     {
+      "word": "dvijánmā",
+      "result": "correct"
+     },
+     {
+      "word": "trī́",
+      "result": "correct"
+     },
+     {
+      "word": "rocanā́ni",
+      "result": "correct"
+     },
+     {
+      "word": "víśvā",
+      "result": "correct"
+     },
+     {
+      "word": "rájāṁsi",
+      "result": "correct"
+     },
+     {
+      "word": "śuśucānó",
+      "result": "correct"
+     },
+     {
+      "word": "asthāt",
+      "result": "correct"
+     },
+     {
+      "word": "hótā",
+      "result": "correct"
+     },
+     {
+      "word": "yájiṣṭho",
+      "result": "correct"
+     },
+     {
+      "word": "apā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "sadhásthe",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 0,
+    "BiLSTM + Grammar": 8,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "01.139.03",
+   "gold": [
+    "yuvā́ṁ",
+    "stómebhir",
+    "devayánto",
+    "aśvināśrāváyanta",
+    "iva",
+    "ślókam",
+    "āyávo",
+    "yuvā́ṁ",
+    "havyā́bhy",
+    "āā̀yávaḥ",
+    "yuvór",
+    "víśvā",
+    "ádhi",
+    "śríyaḥ",
+    "pŕ̥kṣaś",
+    "ca",
+    "viśvavedasā",
+    "pruṣāyánte",
+    "vām",
+    "paváyo",
+    "hiraṇyáye",
+    "ráthe",
+    "dasrā",
+    "hiraṇyáye"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "stómebhir",
+      "result": "correct"
+     },
+     {
+      "word": "devayánto",
+      "result": "correct"
+     },
+     {
+      "word": "aśvínā́śrā́váyanta",
+      "result": "too many marks"
+     },
+     {
+      "word": "iva",
+      "result": "correct"
+     },
+     {
+      "word": "ślókam",
+      "result": "correct"
+     },
+     {
+      "word": "āyávo",
+      "result": "correct"
+     },
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "hávyābhy",
+      "result": "wrong place"
+     },
+     {
+      "word": "āā̀yavaḥ",
+      "result": "too few marks"
+     },
+     {
+      "word": "yuvór",
+      "result": "correct"
+     },
+     {
+      "word": "víśvā",
+      "result": "correct"
+     },
+     {
+      "word": "ádhi",
+      "result": "correct"
+     },
+     {
+      "word": "śríyaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pŕ̥kṣáś",
+      "result": "too many marks"
+     },
+     {
+      "word": "ca",
+      "result": "correct"
+     },
+     {
+      "word": "víśvávedasā",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "pruṣā́yánte",
+      "result": "too many marks"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "paváyo",
+      "result": "correct"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     },
+     {
+      "word": "ráthe",
+      "result": "correct"
+     },
+     {
+      "word": "dásrā",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "stómebhir",
+      "result": "correct"
+     },
+     {
+      "word": "devayánto",
+      "result": "correct"
+     },
+     {
+      "word": "aśvināśrāváyánta",
+      "result": "too many marks"
+     },
+     {
+      "word": "iva",
+      "result": "correct"
+     },
+     {
+      "word": "ślókam",
+      "result": "correct"
+     },
+     {
+      "word": "āyávo",
+      "result": "correct"
+     },
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "havyābhy",
+      "result": "all marks missing"
+     },
+     {
+      "word": "āā̀yáváḥ",
+      "result": "too many marks"
+     },
+     {
+      "word": "yuvór",
+      "result": "correct"
+     },
+     {
+      "word": "víśvā",
+      "result": "correct"
+     },
+     {
+      "word": "ádhi",
+      "result": "correct"
+     },
+     {
+      "word": "śríyaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pŕ̥kṣáś",
+      "result": "too many marks"
+     },
+     {
+      "word": "ca",
+      "result": "correct"
+     },
+     {
+      "word": "viśvavedasā",
+      "result": "correct"
+     },
+     {
+      "word": "pruṣāyánte",
+      "result": "correct"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "paváyo",
+      "result": "correct"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     },
+     {
+      "word": "ráthe",
+      "result": "correct"
+     },
+     {
+      "word": "dásrā",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "stómebhir",
+      "result": "correct"
+     },
+     {
+      "word": "devayánto",
+      "result": "correct"
+     },
+     {
+      "word": "aśvināśrāváyanta",
+      "result": "correct"
+     },
+     {
+      "word": "iva",
+      "result": "correct"
+     },
+     {
+      "word": "ślókam",
+      "result": "correct"
+     },
+     {
+      "word": "āyávo",
+      "result": "correct"
+     },
+     {
+      "word": "yuvā́ṁ",
+      "result": "correct"
+     },
+     {
+      "word": "havyā́bhy",
+      "result": "correct"
+     },
+     {
+      "word": "āā̀yávaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "yuvór",
+      "result": "correct"
+     },
+     {
+      "word": "víśvā",
+      "result": "correct"
+     },
+     {
+      "word": "ádhi",
+      "result": "correct"
+     },
+     {
+      "word": "śríyaḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pŕ̥kṣaś",
+      "result": "correct"
+     },
+     {
+      "word": "ca",
+      "result": "correct"
+     },
+     {
+      "word": "viśvavedasā",
+      "result": "correct"
+     },
+     {
+      "word": "pruṣāyánte",
+      "result": "correct"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "paváyo",
+      "result": "correct"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     },
+     {
+      "word": "ráthe",
+      "result": "correct"
+     },
+     {
+      "word": "dasrā",
+      "result": "correct"
+     },
+     {
+      "word": "hiraṇyáye",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 7,
+    "BiLSTM + Grammar": 5,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "04.054.02",
+   "gold": [
+    "devébhyo",
+    "hí",
+    "prathamáṁ",
+    "yajñíyebhyo",
+    "'mr̥tatváṁ",
+    "suvási",
+    "bhāgám",
+    "uttamám",
+    "ā́d",
+    "íd",
+    "dāmā́naṁ",
+    "savitar",
+    "vy",
+    "ūā̀rṇuṣe",
+    "'nūcīnā́",
+    "jīvitā́",
+    "mā́nuṣebhyaḥ"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "devébhyo",
+      "result": "correct"
+     },
+     {
+      "word": "hí",
+      "result": "correct"
+     },
+     {
+      "word": "prathamáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "yajñíyébhyo",
+      "result": "too many marks"
+     },
+     {
+      "word": "'mr̥tatváṁ",
+      "result": "correct"
+     },
+     {
+      "word": "suvási",
+      "result": "correct"
+     },
+     {
+      "word": "bhāgám",
+      "result": "correct"
+     },
+     {
+      "word": "uttamám",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "dāmā́naṁ",
+      "result": "correct"
+     },
+     {
+      "word": "savitar",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "ūā̀rṇuṣé",
+      "result": "too many marks"
+     },
+     {
+      "word": "'nūcīnā́",
+      "result": "correct"
+     },
+     {
+      "word": "jīvitā́",
+      "result": "correct"
+     },
+     {
+      "word": "mā́nuṣebhyaḥ",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "devébhyo",
+      "result": "correct"
+     },
+     {
+      "word": "hí",
+      "result": "correct"
+     },
+     {
+      "word": "prathamáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "yajñíyébhyó",
+      "result": "too many marks"
+     },
+     {
+      "word": "'mr̥tatvaṁ",
+      "result": "all marks missing"
+     },
+     {
+      "word": "suvasi",
+      "result": "all marks missing"
+     },
+     {
+      "word": "bhāgám",
+      "result": "correct"
+     },
+     {
+      "word": "uttamám",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "dā́mā́naṁ",
+      "result": "too many marks"
+     },
+     {
+      "word": "savitar",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "ūā̀rṇuṣe",
+      "result": "correct"
+     },
+     {
+      "word": "'nūcīnā́",
+      "result": "correct"
+     },
+     {
+      "word": "jīvítā",
+      "result": "wrong place"
+     },
+     {
+      "word": "mā́nuṣebhyaḥ",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "devébhyo",
+      "result": "correct"
+     },
+     {
+      "word": "hí",
+      "result": "correct"
+     },
+     {
+      "word": "prathamáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "yajñíyebhyo",
+      "result": "correct"
+     },
+     {
+      "word": "'mr̥tatváṁ",
+      "result": "correct"
+     },
+     {
+      "word": "suvási",
+      "result": "correct"
+     },
+     {
+      "word": "bhāgám",
+      "result": "correct"
+     },
+     {
+      "word": "uttamám",
+      "result": "correct"
+     },
+     {
+      "word": "ā́d",
+      "result": "correct"
+     },
+     {
+      "word": "íd",
+      "result": "correct"
+     },
+     {
+      "word": "dāmā́naṁ",
+      "result": "correct"
+     },
+     {
+      "word": "savitar",
+      "result": "correct"
+     },
+     {
+      "word": "vy",
+      "result": "correct"
+     },
+     {
+      "word": "ūā̀rṇuṣe",
+      "result": "correct"
+     },
+     {
+      "word": "'nūcīnā́",
+      "result": "correct"
+     },
+     {
+      "word": "jīvitā́",
+      "result": "correct"
+     },
+     {
+      "word": "mā́nuṣebhyaḥ",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 2,
+    "BiLSTM + Grammar": 5,
+    "ByT5-Sanskrit": 0
+   },
+   "both_wrong": 0
+  }
+ ],
+ "bilstm_only": [
+  {
+   "stanza": "01.185.11",
+   "gold": [
+    "idáṁ",
+    "dyāvāpr̥thivī",
+    "satyám",
+    "astu",
+    "pítar",
+    "mā́tar",
+    "yád",
+    "ihópabruvé",
+    "vām",
+    "bhūtáṁ",
+    "devā́nām",
+    "avamé",
+    "ávobhir",
+    "vidyā́meṣáṁ",
+    "vr̥jánaṁ",
+    "jīrádānum"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "idáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "dyā́vāpr̥thivī́",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "satyám",
+      "result": "correct"
+     },
+     {
+      "word": "astu",
+      "result": "correct"
+     },
+     {
+      "word": "pitár",
+      "result": "wrong place"
+     },
+     {
+      "word": "mātár",
+      "result": "wrong place"
+     },
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "ihópábrúvé",
+      "result": "too many marks"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "bhūtáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "devā́nām",
+      "result": "correct"
+     },
+     {
+      "word": "ávamé",
+      "result": "too many marks"
+     },
+     {
+      "word": "ávobhir",
+      "result": "correct"
+     },
+     {
+      "word": "vidyā́meṣáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "vr̥jánaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "jīrádānum",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "idáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "dyāvāpr̥thivī",
+      "result": "correct"
+     },
+     {
+      "word": "satyám",
+      "result": "correct"
+     },
+     {
+      "word": "astu",
+      "result": "correct"
+     },
+     {
+      "word": "pítar",
+      "result": "correct"
+     },
+     {
+      "word": "mā́tar",
+      "result": "correct"
+     },
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "ihópabruvé",
+      "result": "correct"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "bhūtáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "devā́nām",
+      "result": "correct"
+     },
+     {
+      "word": "avamé",
+      "result": "correct"
+     },
+     {
+      "word": "ávobhir",
+      "result": "correct"
+     },
+     {
+      "word": "vidyā́meṣáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "vr̥jánaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "jīrádānum",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "idáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "dyāvāpr̥thivī́",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "satyám",
+      "result": "correct"
+     },
+     {
+      "word": "astu",
+      "result": "correct"
+     },
+     {
+      "word": "pitar",
+      "result": "all marks missing"
+     },
+     {
+      "word": "mātar",
+      "result": "all marks missing"
+     },
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "ihópabruve",
+      "result": "too few marks"
+     },
+     {
+      "word": "vām",
+      "result": "correct"
+     },
+     {
+      "word": "bhūtáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "devā́nām",
+      "result": "correct"
+     },
+     {
+      "word": "avamé",
+      "result": "correct"
+     },
+     {
+      "word": "ávobhir",
+      "result": "correct"
+     },
+     {
+      "word": "vidyā́meṣáṁ",
+      "result": "correct"
+     },
+     {
+      "word": "vr̥jánaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "jīrádānum",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 5,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 4
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "04.055.05",
+   "gold": [
+    "ā́",
+    "párvatasya",
+    "marútām",
+    "ávāṁsi",
+    "devásya",
+    "trātúr",
+    "avri",
+    "bhágasya",
+    "pā́t",
+    "pátir",
+    "jányād",
+    "áṁhaso",
+    "no",
+    "mitró",
+    "mitríyād",
+    "utá",
+    "na",
+    "uruṣyet"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "párvatasya",
+      "result": "correct"
+     },
+     {
+      "word": "marútām",
+      "result": "correct"
+     },
+     {
+      "word": "ávāṁsi",
+      "result": "correct"
+     },
+     {
+      "word": "devásya",
+      "result": "correct"
+     },
+     {
+      "word": "trā́túr",
+      "result": "too many marks"
+     },
+     {
+      "word": "ávri",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "bhágasya",
+      "result": "correct"
+     },
+     {
+      "word": "pā́t",
+      "result": "correct"
+     },
+     {
+      "word": "pátir",
+      "result": "correct"
+     },
+     {
+      "word": "jányād",
+      "result": "correct"
+     },
+     {
+      "word": "áṁhaso",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "mitró",
+      "result": "correct"
+     },
+     {
+      "word": "mitríyād",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "na",
+      "result": "correct"
+     },
+     {
+      "word": "uruṣyét",
+      "result": "mark on unmarked word"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "párvatasya",
+      "result": "correct"
+     },
+     {
+      "word": "marútām",
+      "result": "correct"
+     },
+     {
+      "word": "ávāṁsi",
+      "result": "correct"
+     },
+     {
+      "word": "devásya",
+      "result": "correct"
+     },
+     {
+      "word": "trātúr",
+      "result": "correct"
+     },
+     {
+      "word": "avri",
+      "result": "correct"
+     },
+     {
+      "word": "bhágasya",
+      "result": "correct"
+     },
+     {
+      "word": "pā́t",
+      "result": "correct"
+     },
+     {
+      "word": "pátir",
+      "result": "correct"
+     },
+     {
+      "word": "jányād",
+      "result": "correct"
+     },
+     {
+      "word": "áṁhaso",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "mitró",
+      "result": "correct"
+     },
+     {
+      "word": "mitríyād",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "na",
+      "result": "correct"
+     },
+     {
+      "word": "uruṣyet",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "párvatasya",
+      "result": "correct"
+     },
+     {
+      "word": "marútām",
+      "result": "correct"
+     },
+     {
+      "word": "avāṁsi",
+      "result": "all marks missing"
+     },
+     {
+      "word": "devásya",
+      "result": "correct"
+     },
+     {
+      "word": "trātúr",
+      "result": "correct"
+     },
+     {
+      "word": "ávri",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "bhágasya",
+      "result": "correct"
+     },
+     {
+      "word": "pāt",
+      "result": "all marks missing"
+     },
+     {
+      "word": "pátir",
+      "result": "correct"
+     },
+     {
+      "word": "janyād",
+      "result": "all marks missing"
+     },
+     {
+      "word": "áṁhaso",
+      "result": "correct"
+     },
+     {
+      "word": "no",
+      "result": "correct"
+     },
+     {
+      "word": "mitró",
+      "result": "correct"
+     },
+     {
+      "word": "mitríyād",
+      "result": "correct"
+     },
+     {
+      "word": "utá",
+      "result": "correct"
+     },
+     {
+      "word": "na",
+      "result": "correct"
+     },
+     {
+      "word": "uruṣyet",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 3,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 4
+   },
+   "both_wrong": 0
+  },
+  {
+   "stanza": "08.068.02",
+   "gold": [
+    "túviśuṣma",
+    "túvikrato",
+    "śácīvo",
+    "víśvayā",
+    "mate",
+    "ā́",
+    "paprātha",
+    "mahitvanā́"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "tuviśúṣma",
+      "result": "wrong place"
+     },
+     {
+      "word": "túvikrato",
+      "result": "correct"
+     },
+     {
+      "word": "śácīvo",
+      "result": "correct"
+     },
+     {
+      "word": "víśváyā",
+      "result": "too many marks"
+     },
+     {
+      "word": "maté",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "paprā́tha",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "mahitvanā́",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "túviśuṣma",
+      "result": "correct"
+     },
+     {
+      "word": "túvikrato",
+      "result": "correct"
+     },
+     {
+      "word": "śácīvo",
+      "result": "correct"
+     },
+     {
+      "word": "víśvayā",
+      "result": "correct"
+     },
+     {
+      "word": "mate",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "paprātha",
+      "result": "correct"
+     },
+     {
+      "word": "mahitvanā́",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "tuviśúṣma",
+      "result": "wrong place"
+     },
+     {
+      "word": "tuvikrato",
+      "result": "all marks missing"
+     },
+     {
+      "word": "śacīvo",
+      "result": "all marks missing"
+     },
+     {
+      "word": "víśvayā",
+      "result": "correct"
+     },
+     {
+      "word": "maté",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "paprātha",
+      "result": "correct"
+     },
+     {
+      "word": "mahitvanā́",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 4,
+    "BiLSTM + Grammar": 0,
+    "ByT5-Sanskrit": 4
+   },
+   "both_wrong": 0
+  }
+ ],
+ "all_fail": [
+  {
+   "stanza": "04.040.02",
+   "gold": [
+    "sátvā",
+    "bhariṣó",
+    "gaviṣó",
+    "duvanyasác",
+    "chravasyā́d",
+    "iṣá",
+    "uṣásas",
+    "turaṇyasát",
+    "satyó",
+    "dravó",
+    "dravaráḥ",
+    "pataṁgaró",
+    "dadhikrā́véṣam",
+    "ū́rjaṁ",
+    "svàr",
+    "janat"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "sátvā",
+      "result": "correct"
+     },
+     {
+      "word": "bháriṣo",
+      "result": "wrong place"
+     },
+     {
+      "word": "gavíṣo",
+      "result": "wrong place"
+     },
+     {
+      "word": "duvanyàsac",
+      "result": "wrong place"
+     },
+     {
+      "word": "chrávásyā́d",
+      "result": "too many marks"
+     },
+     {
+      "word": "íṣá",
+      "result": "too many marks"
+     },
+     {
+      "word": "uṣásas",
+      "result": "correct"
+     },
+     {
+      "word": "túraṇyasát",
+      "result": "too many marks"
+     },
+     {
+      "word": "satyó",
+      "result": "correct"
+     },
+     {
+      "word": "drávo",
+      "result": "wrong place"
+     },
+     {
+      "word": "drávaráḥ",
+      "result": "too many marks"
+     },
+     {
+      "word": "pataṁgáró",
+      "result": "too many marks"
+     },
+     {
+      "word": "dadhikrā́veṣám",
+      "result": "wrong place"
+     },
+     {
+      "word": "ū́rjaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "svàr",
+      "result": "correct"
+     },
+     {
+      "word": "janat",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "sátvā",
+      "result": "correct"
+     },
+     {
+      "word": "bharíṣo",
+      "result": "wrong place"
+     },
+     {
+      "word": "gaviṣó",
+      "result": "correct"
+     },
+     {
+      "word": "duvanyàsac",
+      "result": "wrong place"
+     },
+     {
+      "word": "chrávasyād",
+      "result": "wrong place"
+     },
+     {
+      "word": "íṣa",
+      "result": "wrong place"
+     },
+     {
+      "word": "uṣásas",
+      "result": "correct"
+     },
+     {
+      "word": "turaṇyasát",
+      "result": "correct"
+     },
+     {
+      "word": "satyó",
+      "result": "correct"
+     },
+     {
+      "word": "drávo",
+      "result": "wrong place"
+     },
+     {
+      "word": "draváraḥ",
+      "result": "wrong place"
+     },
+     {
+      "word": "pataṁgáro",
+      "result": "wrong place"
+     },
+     {
+      "word": "dadhikrā́veṣam",
+      "result": "too few marks"
+     },
+     {
+      "word": "ū́rjaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "svàr",
+      "result": "correct"
+     },
+     {
+      "word": "janat",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "sátvā",
+      "result": "correct"
+     },
+     {
+      "word": "bharíṣo",
+      "result": "wrong place"
+     },
+     {
+      "word": "gavíṣo",
+      "result": "wrong place"
+     },
+     {
+      "word": "duvanyasac",
+      "result": "all marks missing"
+     },
+     {
+      "word": "chravasyā́d",
+      "result": "correct"
+     },
+     {
+      "word": "íṣa",
+      "result": "wrong place"
+     },
+     {
+      "word": "uṣásas",
+      "result": "correct"
+     },
+     {
+      "word": "turaṇyasat",
+      "result": "all marks missing"
+     },
+     {
+      "word": "satyó",
+      "result": "correct"
+     },
+     {
+      "word": "drávo",
+      "result": "wrong place"
+     },
+     {
+      "word": "dravaráḥ",
+      "result": "correct"
+     },
+     {
+      "word": "pataṁgaró",
+      "result": "correct"
+     },
+     {
+      "word": "dadhikrā́veṣam",
+      "result": "too few marks"
+     },
+     {
+      "word": "ū́rjaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "svàr",
+      "result": "correct"
+     },
+     {
+      "word": "janat",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 10,
+    "BiLSTM + Grammar": 8,
+    "ByT5-Sanskrit": 7
+   },
+   "both_wrong": 5
+  },
+  {
+   "stanza": "08.004.02",
+   "gold": [
+    "yád",
+    "vā",
+    "rúme",
+    "rúśame",
+    "śyā́vake",
+    "kŕ̥pa",
+    "índra",
+    "mādáyase",
+    "sácā",
+    "káṇvāsas",
+    "tvā",
+    "bráhmabhi",
+    "stómavāhasa",
+    "índrā́",
+    "yachanty",
+    "ā́",
+    "gahi"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "vā",
+      "result": "correct"
+     },
+     {
+      "word": "rumé",
+      "result": "wrong place"
+     },
+     {
+      "word": "ruśame",
+      "result": "all marks missing"
+     },
+     {
+      "word": "śyā́vaké",
+      "result": "too many marks"
+     },
+     {
+      "word": "kŕ̥pá",
+      "result": "too many marks"
+     },
+     {
+      "word": "indra",
+      "result": "all marks missing"
+     },
+     {
+      "word": "mādáyase",
+      "result": "correct"
+     },
+     {
+      "word": "sácā",
+      "result": "correct"
+     },
+     {
+      "word": "káṇvāsas",
+      "result": "correct"
+     },
+     {
+      "word": "tvā",
+      "result": "correct"
+     },
+     {
+      "word": "bráhmabhi",
+      "result": "correct"
+     },
+     {
+      "word": "stómavāhása",
+      "result": "too many marks"
+     },
+     {
+      "word": "índrā́",
+      "result": "correct"
+     },
+     {
+      "word": "yáchanty",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "gahi",
+      "result": "correct"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "vā",
+      "result": "correct"
+     },
+     {
+      "word": "rumé",
+      "result": "wrong place"
+     },
+     {
+      "word": "ruśáme",
+      "result": "wrong place"
+     },
+     {
+      "word": "śyāváke",
+      "result": "wrong place"
+     },
+     {
+      "word": "kŕ̥pá",
+      "result": "too many marks"
+     },
+     {
+      "word": "indra",
+      "result": "all marks missing"
+     },
+     {
+      "word": "mādáyase",
+      "result": "correct"
+     },
+     {
+      "word": "sácā",
+      "result": "correct"
+     },
+     {
+      "word": "káṇvāsas",
+      "result": "correct"
+     },
+     {
+      "word": "tvā",
+      "result": "correct"
+     },
+     {
+      "word": "bráhmabhi",
+      "result": "correct"
+     },
+     {
+      "word": "stómavāhasa",
+      "result": "correct"
+     },
+     {
+      "word": "índrā́",
+      "result": "correct"
+     },
+     {
+      "word": "yachanty",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "gahi",
+      "result": "correct"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "yád",
+      "result": "correct"
+     },
+     {
+      "word": "vā",
+      "result": "correct"
+     },
+     {
+      "word": "rumé",
+      "result": "wrong place"
+     },
+     {
+      "word": "ruśáme",
+      "result": "wrong place"
+     },
+     {
+      "word": "śyāvaké",
+      "result": "wrong place"
+     },
+     {
+      "word": "kr̥pá",
+      "result": "wrong place"
+     },
+     {
+      "word": "indra",
+      "result": "all marks missing"
+     },
+     {
+      "word": "mādáyase",
+      "result": "correct"
+     },
+     {
+      "word": "sácā",
+      "result": "correct"
+     },
+     {
+      "word": "káṇvāsas",
+      "result": "correct"
+     },
+     {
+      "word": "tvā",
+      "result": "correct"
+     },
+     {
+      "word": "bráhmabhí",
+      "result": "too many marks"
+     },
+     {
+      "word": "stómavāhasa",
+      "result": "correct"
+     },
+     {
+      "word": "indrā́",
+      "result": "too few marks"
+     },
+     {
+      "word": "yachanty",
+      "result": "correct"
+     },
+     {
+      "word": "ā́",
+      "result": "correct"
+     },
+     {
+      "word": "gahi",
+      "result": "correct"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 7,
+    "BiLSTM + Grammar": 5,
+    "ByT5-Sanskrit": 7
+   },
+   "both_wrong": 5
+  },
+  {
+   "stanza": "10.077.01",
+   "gold": [
+    "abhraprúṣo",
+    "ná",
+    "vācā́",
+    "pruṣā",
+    "vásu",
+    "havíṣmanto",
+    "ná",
+    "yajñā́",
+    "vijānúṣaḥ",
+    "sumā́rutaṁ",
+    "ná",
+    "brahmā́ṇam",
+    "arháse",
+    "gaṇám",
+    "astoṣy",
+    "eṣāṁ",
+    "ná",
+    "śobháse"
+   ],
+   "systems": {
+    "BiLSTM": [
+     {
+      "word": "ábhraprúṣo",
+      "result": "too many marks"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "vā́cā́",
+      "result": "too many marks"
+     },
+     {
+      "word": "pruṣā́",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "vásu",
+      "result": "correct"
+     },
+     {
+      "word": "havíṣmanto",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "yajñā́",
+      "result": "correct"
+     },
+     {
+      "word": "vijā́núṣaḥ",
+      "result": "too many marks"
+     },
+     {
+      "word": "súmā́rutáṁ",
+      "result": "too many marks"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "brahmā́ṇam",
+      "result": "correct"
+     },
+     {
+      "word": "árháse",
+      "result": "too many marks"
+     },
+     {
+      "word": "gaṇám",
+      "result": "correct"
+     },
+     {
+      "word": "ástoṣy",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "eṣāṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śóbhase",
+      "result": "wrong place"
+     }
+    ],
+    "BiLSTM + Grammar": [
+     {
+      "word": "abhraprúṣo",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "vācā́",
+      "result": "correct"
+     },
+     {
+      "word": "prúṣā́",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "vásu",
+      "result": "correct"
+     },
+     {
+      "word": "havíṣmanto",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "yajñā́",
+      "result": "correct"
+     },
+     {
+      "word": "vijānuṣaḥ",
+      "result": "all marks missing"
+     },
+     {
+      "word": "súmārutaṁ",
+      "result": "wrong place"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "brahmā́ṇam",
+      "result": "correct"
+     },
+     {
+      "word": "arhase",
+      "result": "all marks missing"
+     },
+     {
+      "word": "gaṇám",
+      "result": "correct"
+     },
+     {
+      "word": "ástoṣy",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "eṣāṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śóbháse",
+      "result": "too many marks"
+     }
+    ],
+    "ByT5-Sanskrit": [
+     {
+      "word": "abhraprúṣo",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "vācā́",
+      "result": "correct"
+     },
+     {
+      "word": "prúṣā",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "vásu",
+      "result": "correct"
+     },
+     {
+      "word": "havíṣmanto",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "yajñā́",
+      "result": "correct"
+     },
+     {
+      "word": "víjānuṣaḥ",
+      "result": "wrong place"
+     },
+     {
+      "word": "sumā́rutaṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "brahmā́ṇam",
+      "result": "correct"
+     },
+     {
+      "word": "arhase",
+      "result": "all marks missing"
+     },
+     {
+      "word": "gaṇám",
+      "result": "correct"
+     },
+     {
+      "word": "ástoṣy",
+      "result": "mark on unmarked word"
+     },
+     {
+      "word": "eṣāṁ",
+      "result": "correct"
+     },
+     {
+      "word": "ná",
+      "result": "correct"
+     },
+     {
+      "word": "śobhase",
+      "result": "all marks missing"
+     }
+    ]
+   },
+   "wrong": {
+    "BiLSTM": 8,
+    "BiLSTM + Grammar": 6,
+    "ByT5-Sanskrit": 5
+   },
+   "both_wrong": 5
+  }
+ ]
+}

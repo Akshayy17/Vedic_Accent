@@ -1,0 +1,4 @@
+# ByT5: train_byt5.py and inference.py --byt5
+accelerate>=1.0
+peft>=0.13
+transformers>=4.46

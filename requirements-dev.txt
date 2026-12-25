@@ -1,0 +1,5 @@
+# figures, dataset building and tests
+indic-transliteration>=2.3
+matplotlib>=3.8
+playwright>=1.40
+pytest>=8.0

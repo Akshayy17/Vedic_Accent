@@ -1,0 +1,7 @@
+{
+  "model": "bilstm",
+  "script": "deva",
+  "features": [],
+  "use_head": false,
+  "seed": 18
+}

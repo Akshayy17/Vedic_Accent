@@ -1,0 +1,49 @@
+system,label,precision,recall,f1,support
+Word lookup,none,0.95690,0.99407,0.97513,161486
+Word lookup,acute,0.95356,0.73434,0.82972,26425
+Word lookup,grave,0.87097,0.45542,0.59810,415
+BiLSTM,none,0.99103,0.95757,0.97400,161486
+BiLSTM,acute,0.78687,0.94527,0.85883,26425
+BiLSTM,grave,0.70997,0.94057,0.80910,415
+BiLSTM + Morphology,none,0.98977,0.98240,0.98610,161486
+BiLSTM + Morphology,acute,0.89830,0.93680,0.91713,26425
+BiLSTM + Morphology,grave,0.80847,0.95503,0.87560,415
+BiLSTM + Grammar,none,0.98983,0.98267,0.98627,161486
+BiLSTM + Grammar,acute,0.90000,0.93767,0.91843,26425
+BiLSTM + Grammar,grave,0.82327,0.95020,0.88220,415
+BiLSTM + Grammar + Head,none,0.99007,0.98297,0.98650,161486
+BiLSTM + Grammar + Head,acute,0.90187,0.93880,0.91993,26425
+BiLSTM + Grammar + Head,grave,0.80440,0.93897,0.86633,415
+"BiLSTM + Grammar, grammar removed at test time",none,0.96526,0.90665,0.93500,161486
+"BiLSTM + Grammar, grammar removed at test time",acute,0.58688,0.79531,0.67500,26425
+"BiLSTM + Grammar, grammar removed at test time",grave,0.42312,0.79036,0.55084,415
+Step 1: + case,none,0.99097,0.97290,0.98187,161486
+Step 1: + case,acute,0.85227,0.94477,0.89613,26425
+Step 1: + case,grave,0.78173,0.93093,0.84973,415
+Step 2: + upos,none,0.99103,0.97553,0.98320,161486
+Step 2: + upos,acute,0.86520,0.94463,0.90310,26425
+Step 2: + upos,grave,0.76490,0.94537,0.84543,415
+Step 3: + deprel,none,0.99127,0.97517,0.98313,161486
+Step 3: + deprel,acute,0.86353,0.94610,0.90297,26425
+Step 3: + deprel,grave,0.75637,0.93973,0.83797,415
+Step 4: + tense,none,0.99207,0.97420,0.98303,161486
+Step 4: + tense,acute,0.85987,0.95077,0.90297,26425
+Step 4: + tense,grave,0.75490,0.94617,0.83957,415
+Step 5: + person,none,0.99133,0.97593,0.98357,161486
+Step 5: + person,acute,0.86740,0.94693,0.90540,26425
+Step 5: + person,grave,0.77477,0.94380,0.85090,415
+Step 6: + gender,none,0.99117,0.97677,0.98390,161486
+Step 6: + gender,acute,0.87107,0.94540,0.90667,26425
+Step 6: + gender,grave,0.78913,0.94297,0.85910,415
+Step 7: + number,none,0.99100,0.97737,0.98413,161486
+Step 7: + number,acute,0.87390,0.94453,0.90783,26425
+Step 7: + number,grave,0.78377,0.94540,0.85700,415
+Step 8: + mood,none,0.99140,0.97623,0.98377,161486
+Step 8: + mood,acute,0.86840,0.94707,0.90600,26425
+Step 8: + mood,grave,0.78860,0.94380,0.85923,415
+ByT5-Sanskrit LoRA,none,0.95120,0.95840,0.95480,161486
+ByT5-Sanskrit LoRA,acute,0.73390,0.70240,0.71780,26425
+ByT5-Sanskrit LoRA,grave,0.62240,0.49640,0.55230,415
+ByT5-Sanskrit,none,0.98780,0.98890,0.98840,161486
+ByT5-Sanskrit,acute,0.93190,0.92570,0.92880,26425
+ByT5-Sanskrit,grave,0.89590,0.89160,0.89370,415

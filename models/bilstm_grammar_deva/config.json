@@ -1,0 +1,17 @@
+{
+  "model": "bilstm",
+  "script": "deva",
+  "features": [
+    "lemma",
+    "upos",
+    "case",
+    "gender",
+    "number",
+    "tense",
+    "mood",
+    "person",
+    "deprel"
+  ],
+  "use_head": false,
+  "seed": 19
+}

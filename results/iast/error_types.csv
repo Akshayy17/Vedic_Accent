@@ -1,0 +1,33 @@
+system,type,words
+Word lookup,correct,25122.0
+Word lookup,wrong place,230.0
+Word lookup,too many marks,23.0
+Word lookup,too few marks,95.0
+Word lookup,mark on unmarked word,697.0
+Word lookup,all marks missing,6524.0
+Word lookup,wrong mark,16.0
+Word lookup,letters changed,0.0
+BiLSTM,correct,25905.3
+BiLSTM,wrong place,671.7
+BiLSTM,too many marks,3342.7
+BiLSTM,too few marks,93.0
+BiLSTM,mark on unmarked word,2178.7
+BiLSTM,all marks missing,460.7
+BiLSTM,wrong mark,55.0
+BiLSTM,letters changed,0.0
+BiLSTM + Grammar,correct,29441.0
+BiLSTM + Grammar,wrong place,829.3
+BiLSTM + Grammar,too many marks,1196.7
+BiLSTM + Grammar,too few marks,115.3
+BiLSTM + Grammar,mark on unmarked word,547.0
+BiLSTM + Grammar,all marks missing,549.7
+BiLSTM + Grammar,wrong mark,28.0
+BiLSTM + Grammar,letters changed,0.0
+ByT5-Sanskrit,correct,30119.0
+ByT5-Sanskrit,wrong place,1151.0
+ByT5-Sanskrit,too many marks,102.0
+ByT5-Sanskrit,too few marks,148.0
+ByT5-Sanskrit,mark on unmarked word,505.0
+ByT5-Sanskrit,all marks missing,637.0
+ByT5-Sanskrit,wrong mark,38.0
+ByT5-Sanskrit,letters changed,7.0

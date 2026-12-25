@@ -1,0 +1,119 @@
+[
+ {
+  "text": "agnim īḷe purohitaṁ yajñasya devam r̥tvijam hotāraṁ ratnadhātamam",
+  "words": [
+   {
+    "lemma": "agni",
+    "upos": "NOUN",
+    "deprel": "obj",
+    "head": 2,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "īḍ",
+    "upos": "VERB",
+    "deprel": "root",
+    "head": 0,
+    "feats": {
+     "case": null,
+     "gender": null,
+     "number": "Sing",
+     "tense": "Pres",
+     "mood": "Ind",
+     "person": "1"
+    }
+   },
+   {
+    "lemma": "purohita",
+    "upos": "NOUN",
+    "deprel": "nmod:appos",
+    "head": 1,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "yajña",
+    "upos": "NOUN",
+    "deprel": "nmod",
+    "head": 3,
+    "feats": {
+     "case": "Gen",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "deva",
+    "upos": "NOUN",
+    "deprel": "conj",
+    "head": 3,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "ṛtvij",
+    "upos": "NOUN",
+    "deprel": "conj",
+    "head": 3,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "hotṛ",
+    "upos": "NOUN",
+    "deprel": "conj",
+    "head": 3,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   },
+   {
+    "lemma": "dhātama",
+    "upos": "ADJ",
+    "deprel": "acl",
+    "head": 7,
+    "feats": {
+     "case": "Acc",
+     "gender": "Masc",
+     "number": "Sing",
+     "tense": null,
+     "mood": null,
+     "person": null
+    }
+   }
+  ]
+ }
+]

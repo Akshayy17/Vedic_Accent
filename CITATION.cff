@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+title: Ṛgvedic Accent Prediction using Syntactic Information
+type: software
+authors:
+  - family-names: Bhattacharyya
+    given-names: Anustup
+  - family-names: Gaikwad
+    given-names: Akshay
+  - family-names: Joshi
+    given-names: Rushikesh K.
+  - family-names: Kulkarni
+    given-names: Malhar
+repository-code: https://github.com/Akshayy17/Vedic_Accent
+license: MIT
+version: 1.0.0
