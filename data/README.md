@@ -53,7 +53,7 @@ The first word of verse 1.1.1:
 
 The paper prints the same record with `units` and `labels` combined in one list called `subunits`.
 
-How the dataset was made is explained in [docs/2_data.md](../docs/2_data.md).
+How the dataset was made is explained in [the main page](../README.md#3-stage-1-sources).
 
 ## Sources
 

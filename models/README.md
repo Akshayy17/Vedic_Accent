@@ -15,7 +15,7 @@ Each folder contains `config.json` (settings), `vocab.json` (known letters and g
 
 - For plain text: a `letters` model. This is the default of `inference.py`.
 - If you have the grammar of every word: a `grammar` model. Pass a JSON file like [examples/verse_with_grammar.json](../examples/verse_with_grammar.json) with `--grammar`. The values must follow the Digital Corpus of Sanskrit.
-- Do not give plain text to a `grammar` model. Without grammar it is much worse than a `letters` model (see [Results](../docs/6_results.md#what-if-the-grammar-is-missing)).
+- Do not give plain text to a `grammar` model. Without grammar it is much worse than a `letters` model (see [Results](../README.md#what-if-the-grammar-is-missing)).
 
 The Roman models expect the spelling of the edition: `ṁ` and `r̥`. `inference.py` also accepts `ṃ` and `ṛ` and rewrites them.
 

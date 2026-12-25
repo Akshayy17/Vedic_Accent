@@ -159,10 +159,23 @@ ERROR_TYPES = ("wrong place", "too many marks", "too few marks", "mark on unmark
                "all marks missing", "wrong mark", "letters changed")
 
 
+VOWELS = set("aāiīuūeo") | {"r̥", "r̥̄", "l̥"}
+
+
+def syllable_count(units, script):
+    """Number of syllables: vowels in Roman text (ai and au count once), aksharas in Devanagari."""
+    if script == "deva":
+        return len(units)
+    pairs = zip(units, units[1:] + [""])
+    return sum(u in VOWELS for u in units) - sum(a == "a" and b in ("i", "u") for a, b in pairs)
+
+
 def slices_of(word, accented, form_counts, verse_position, book, script):
     """Names of the groups a test word belongs to."""
     feats = word["feats"]
     out = [("part of speech", word["upos"] or "no grammar found"), ("book", f"{book:02d}")]
+    n = syllable_count(word["units"], script)
+    out.append(("syllables", str(n) if n < 8 else "8 or more"))
     if not form_counts:
         out.append(("word form in training", "never seen"))
     elif len(form_counts) == 1:
@@ -234,6 +247,8 @@ def main():
                               for lab in runs[0]["per_class"]}
         entry["confusion"] = np.mean([r["confusion"] for r in runs], axis=0).tolist()
         summary["systems"][system] = entry
+        heights, edges = np.histogram(100 * draws[system][:, METRICS.index("word_accuracy")], bins=np.arange(0, 100.05, 0.1))
+        entry["bootstrap_word_accuracy"] = {f"{e:.1f}": int(h) for h, e in zip(heights, edges) if h}
 
     write_csv(out_dir / "main_results.csv", ["system", "runs"] + [f"{m}{s}" for m in METRICS for s in ("", "_std", "_ci_low", "_ci_high")],
               [[name, e["runs"]] + [("" if e[m][k] is None else f"{e[m][k]:.5f}") for m in METRICS for k in ("mean", "std", "ci_low", "ci_high")]
@@ -270,16 +285,19 @@ def main():
     for system in ANALYSED:
         if system not in preds:
             continue
-        errors, hits = Counter(), Counter()
+        errors, hits, per_verse = Counter(), Counter(), Counter()
         for lines in preds[system]:
             for words, groups, line in zip(gold_words, word_groups, lines):
+                before = errors["correct"]
                 for w, group, p in zip(words, groups, align_words(words, canonical(line, script).split())):
                     kind = error_type(w, p, script)
                     errors[kind] += 1
                     if kind == "correct":
                         hits.update(group)
+                per_verse[len(words) - errors["correct"] + before] += 1
         n = len(preds[system])
         summary["errors"][system] = {k: errors[k] / n for k in ("correct",) + ERROR_TYPES}
+        summary.setdefault("wrong_words_per_verse", {})[system] = {k: v / n for k, v in sorted(per_verse.items())}
         accuracy[system] = {g: hits[g] / n / sizes[g] for g in sizes}
     write_csv(out_dir / "error_types.csv", ["system", "type", "words"],
               [[s, k, f"{v:.1f}"] for s, e in summary["errors"].items() for k, v in e.items()])
