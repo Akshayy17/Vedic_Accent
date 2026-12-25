@@ -196,7 +196,6 @@ def metrics(_):
     return (f'<table style="margin:auto">{row("Edition", gold, 0)}{row("Predicted", pred, 1)}{marks}</table><div style="display:flex;gap:12px;margin-top:16px;justify-content:center">{cards}</div>')
 
 
-
 def marked(word):
     """HTML of a word with its accented letters in colour."""
     out = []
@@ -332,36 +331,6 @@ def architecture(_):
             f'<div class=down style="width:810px">↓</div><div class="row">{side(2, "letters")}{second}</div></div>')
 
 
-def lora(_):
-    def part(name, cls, items):
-        return f'<div class="col" style="align-items:center;gap:10px"><b>{name}</b>{"".join(items)}</div>'
-    big = "width:230px;height:118px;display:flex;align-items:center;justify-content:center;flex-direction:column"
-    return ('<div style="display:flex;gap:70px">'
-            + part("Full fine-tuning", "b", [box("582 M weights<div class=s>all trained</div>", "b", big)])
-            + part("LoRA", "io", ['<div class="row" style="gap:12px">' + box("582 M weights<div class=s>fixed</div>", "io", big) + '<span style="font-size:22px">+</span>' + box("4.4 M<div class=s>trained</div>", "b", "width:92px;padding:10px 4px") + "</div>"]) + "</div>")
-
-
-def lookup(_):
-    rows = [("agnim", "agním", "in training"), ("deva", "deva", "in training, several accents"), ("abhrapruṣo", "abhrapruṣo", "not in training")]
-    train = {}
-    from collections import Counter
-    from vedic_accent.text import strip_accents
-    for r in load_split("iast", "train"):
-        for w in canonical(r["text_accented"], "iast").split():
-            train.setdefault(strip_accents(w, "iast"), Counter())[w] += 1
-    out = ""
-    for word, _, _ in rows:
-        seen = train.get(word, Counter()).most_common(3)
-        chips = "".join(f'<span class="box {"b" if i == 0 else "io"}" style="padding:5px 11px;margin-right:6px">{marked(w)} <span class=s>{n}×</span></span>' for i, (w, n) in enumerate(seen)) or '<span class="s">–</span>'
-        out += f'<tr style="border-top:1px solid #e6e6e6"><td style="font-size:20px">{word}</td><td style="text-align:left">{chips}</td><td style="font-size:20px">{marked(seen[0][0]) if seen else word}</td></tr>'
-    return f'<table><tr class=s><td>Word</td><td style="text-align:left">Found in training</td><td>Output</td></tr>{out}</table>'
-
-
-def training_loop(_):
-    return ('<div class="row">' + box("Verse<div class=s>32 at a time</div>", "io", "width:130px") + ARROW + box("Model", "a", "width:110px") + ARROW + box("Predicted labels", "", "width:130px") + ARROW
-            + box("Compare with edition<div class=s>loss</div>", "c", "width:165px") + ARROW + box("Correct the weights", "a", "width:140px") + ARROW + box("Next verses", "io", "width:120px") + "</div>")
-
-
 def verse_heat(_):
     """Probability of an accent on every letter, letters-only model and grammar model."""
     record = next(r for r in load_split("iast", "test") if r["stanza"] == "05.081.05")
@@ -405,9 +374,9 @@ def error_examples(_):
     return f"<table>{out}</table>"
 
 
-def gallery(rule):
+def gallery(rule, verses):
     def draw(_):
-        data = json.loads((ROOT / "results/iast/examples.json").read_text(encoding="utf-8"))[rule]
+        data = json.loads((ROOT / "results/iast/examples.json").read_text(encoding="utf-8"))[rule][:verses]
         out = ""
         for e in data:
             out += f'<div style="margin-bottom:18px;max-width:1180px"><div class=s style="margin-bottom:4px">Verse {".".join(str(int(x)) for x in e["stanza"].split("."))}</div>'
@@ -420,14 +389,32 @@ def gallery(rule):
         return out
     return draw
 
-FIGURES = {"background_accents": notation, "data_alignment": alignment, "data_dependencies": dependencies, "model_step1_words": word_vector,
-           "model_step2_letters": letter_step, "model_byt5": byt5, "evaluation_metrics": metrics,
-           "overview_stages": stages, "overview_pipeline": pipeline, "background_sentence": sentence_accents, "data_sources": sources,
-           "data_labels": make_labels, "data_leakage": leakage, "model_letter_patterns": letter_patterns, "model_reading": reading,
-           "model_head_attention": head_attention, "model_architecture": architecture, "model_lora": lora, "model_lookup": lookup,
-           "training_loop": training_loop, "example_probabilities": verse_heat, "errors_examples": error_examples,
-           "verses_grammar_helps": gallery("grammar_helps"), "verses_all_correct": gallery("all_correct"), "verses_byt5_only": gallery("byt5_only"),
-           "verses_bilstm_only": gallery("bilstm_only"), "verses_all_fail": gallery("all_fail")}
+FIGURES = {
+    "background_accents": notation,
+    "data_alignment": alignment,
+    "data_dependencies": dependencies,
+    "model_step1_words": word_vector,
+    "model_step2_letters": letter_step,
+    "model_byt5": byt5,
+    "evaluation_metrics": metrics,
+    "overview_stages": stages,
+    "overview_pipeline": pipeline,
+    "background_sentence": sentence_accents,
+    "data_sources": sources,
+    "data_labels": make_labels,
+    "data_leakage": leakage,
+    "model_letter_patterns": letter_patterns,
+    "model_reading": reading,
+    "model_head_attention": head_attention,
+    "model_architecture": architecture,
+    "example_probabilities": verse_heat,
+    "errors_examples": error_examples,
+    "verses_grammar_helps": gallery("grammar_helps", 2),
+    "verses_all_correct": gallery("all_correct", 1),
+    "verses_byt5_only": gallery("byt5_only", 1),
+    "verses_bilstm_only": gallery("bilstm_only", 1),
+    "verses_all_fail": gallery("all_fail", 2),
+}
 
 
 def main():

@@ -239,10 +239,6 @@ def groups(res):
     grouped(res, "iast", [(("finite verb", "unaccented"), "Finite verb, unaccented"), (("finite verb", "accented"), "Finite verb, accented"),
                           (("vocative", "unaccented"), "Vocative, unaccented"), (("vocative", "accented"), "Vocative, accented"),
                           (("vocative position", "first word of verse"), "Vocative, first word of verse")], "errors_verbs_vocatives", 3.9)
-    pos = [("NOUN", "Noun"), ("VERB", "Verb"), ("ADJ", "Adjective"), ("PRON", "Pronoun"), ("ADP", "Preposition / preverb"),
-           ("PART", "Particle"), ("ADV", "Adverb"), ("CONJ", "Conjunction"), ("NUM", "Numeral")]
-    grouped(res, "iast", [(("part of speech", p), label) for p, label in pos] + [(("part of speech", "no grammar found"), "No grammar found")],
-            "errors_part_of_speech", 7.0)
 
 
 def error_types(res):
@@ -294,42 +290,6 @@ def grammar_removed(res):
 def per_script(height, width=9.4, **kw):
     fig, axes = plt.subplots(1, 2, figsize=(width, height), **kw)
     return fig, dict(zip(("iast", "deva"), axes))
-
-
-def verse_lengths(_):
-    fig, axes = per_script(2.8)
-    for script, ax in axes.items():
-        n = Counter(sum(bool(w["units"]) for w in r["words"]) for s in SPLITS for r in load_split(script, s))
-        ax.bar(list(n), list(n.values()), color=DARK if script == "iast" else LIGHT, width=0.8)
-        ax.set_xlabel(f"Words in a verse, {SCRIPT_NAME[script]}")
-        ax.set_ylabel("Verses")
-        ax.grid(axis="y")
-    fig.subplots_adjust(wspace=0.26)
-    save(fig, "data_verse_lengths")
-
-
-def alignment_quality(_):
-    fig, ax = plt.subplots(figsize=(8.2, 1.7))
-    parts = [("identical", DARK), ("similar", LIGHT), ("no grammar", "#d9d9d6")]
-    for y, script in enumerate(("iast", "deva")):
-        sims = [w["align_sim"] for s in SPLITS for r in load_split(script, s) for w in r["words"] if w["units"]]
-        shares = [sum(x == 1 for x in sims), sum(0 < x < 1 for x in sims), sum(x == 0 for x in sims)]
-        left = 0
-        for (_, color), n in zip(parts, shares):
-            v = 100 * n / len(sims)
-            ax.barh(y, v, left=left, color=color, height=0.55, edgecolor="white", linewidth=1.5)
-            if v > 5:
-                ax.text(left + v / 2, y, f"{v:.1f}%", ha="center", va="center", color="white" if color == DARK else INK)
-            else:
-                ax.text(100.8, y, f"{v:.1f}%", va="center")
-            left += v
-    ax.set_yticks([0, 1], [SCRIPT_NAME["iast"], SCRIPT_NAME["deva"]])
-    ax.invert_yaxis()
-    ax.set_xlim(0, 106)
-    ax.set_xticks([])
-    ax.spines[["left", "bottom"]].set_visible(False)
-    legend_above(ax, [Patch(color=c, label=n) for n, c in parts], 3)
-    save(fig, "data_alignment_quality")
 
 
 FIELD_NAMES = {"lemma": "Lemma", "upos": "Part of speech", "number": "Number", "case": "Case", "gender": "Gender", "tense": "Tense",
@@ -394,110 +354,6 @@ def accent_position(_):
     save(fig, "data_accent_position")
 
 
-def word_forms(res):
-    kinds = [("seen, one accentuation", "seen, always the same accent", DARK), ("seen, several accentuations", "seen, different accents", LIGHT),
-             ("never seen", "never seen", ORANGE)]
-    fig, ax = plt.subplots(figsize=(8.2, 1.7))
-    for y, script in enumerate(("iast", "deva")):
-        n = {g["value"]: g["words"] for g in res[script]["groups"] if g["group"] == "word form in training"}
-        left = 0
-        for k, _, color in kinds:
-            v = 100 * n[k] / sum(n.values())
-            ax.barh(y, v, left=left, color=color, height=0.55, edgecolor="white", linewidth=1.5)
-            ax.text(left + v / 2, y, f"{v:.0f}%", ha="center", va="center", color=INK if color == LIGHT else "white")
-            left += v
-    ax.set_yticks([0, 1], [SCRIPT_NAME["iast"], SCRIPT_NAME["deva"]])
-    ax.invert_yaxis()
-    ax.set_xticks([])
-    ax.spines[["left", "bottom"]].set_visible(False)
-    legend_above(ax, [Patch(color=c, label=t) for _, t, c in kinds], 3)
-    save(fig, "data_seen_words")
-
-
-MAIN = ("BiLSTM", "BiLSTM + Morphology", "BiLSTM + Grammar", "BiLSTM + Grammar + Head", "ByT5-Sanskrit LoRA", "ByT5-Sanskrit")
-
-
-def system_color(name):
-    return AQUA if "ByT5" in name else BLUE if name == "BiLSTM" else ORANGE
-
-
-def all_scores(res):
-    panels = [("macro_f1", "Macro-F1", 1), ("unit_accuracy", None, 100), ("word_accuracy", "Word accuracy (%)", 100),
-              ("wer_words", "WER per word", 1), ("cer", "CER", 1), ("der", "DER", 1)]
-    for script in ("iast", "deva"):
-        fig, axes = plt.subplots(2, 3, figsize=(9.8, 5.0), sharey=True)
-        for ax, (m, title, scale) in zip(axes.flat, panels):
-            values = [scale * res[script]["systems"][s][m]["mean"] for s in MAIN]
-            top = 100 if scale == 100 else 1 if m == "macro_f1" else max(values)
-            for y, (s, v) in enumerate(zip(MAIN, values)):
-                ax.barh(y, v, color=system_color(s), height=0.6)
-                ax.text(v + top * 0.02, y, f"{v:.1f}" if scale == 100 else f"{v:.3f}", va="center", fontsize=9)
-            ax.set_xlim(0, top * 1.2)
-            ax.set_xlabel(title or ("Letter accuracy (%)" if script == "iast" else "Syllable accuracy (%)"))
-            ax.grid(axis="x")
-            ax.spines["left"].set_visible(False)
-        axes[0][0].set_yticks(range(len(MAIN)), MAIN)
-        axes[0][0].invert_yaxis()
-        fig.subplots_adjust(wspace=0.1, hspace=0.38)
-        save(fig, f"results_all_scores_{script}")
-
-
-def bootstrap(res):
-    fig, axes = per_script(2.9)
-    for script, ax in axes.items():
-        for s in COLOR:
-            h = res[script]["systems"][s]["bootstrap_word_accuracy"]
-            ax.bar([float(k) + 0.05 for k in h], [100 * v / 10000 for v in h.values()], width=0.1, color=COLOR[s], alpha=0.85)
-        ax.set_xlabel(f"Word accuracy (%), {SCRIPT_NAME[script]}")
-        ax.set_ylabel("Share of draws (%)")
-        ax.set_ylim(bottom=0)
-        ax.grid(axis="y")
-    legend_above(fig, [Patch(color=c, label=s) for s, c in COLOR.items()], 4, 0.92)
-    fig.subplots_adjust(wspace=0.24)
-    save(fig, "results_bootstrap")
-
-
-def label_scores(res):
-    fig, axes = plt.subplots(2, 3, figsize=(9.4, 5.0), sharey=True)
-    systems = ("BiLSTM", "BiLSTM + Grammar", "ByT5-Sanskrit")
-    for row, script in zip(axes, ("iast", "deva")):
-        for ax, lab in zip(row, res[script]["systems"]["BiLSTM"]["per_class"]):
-            for i, s in enumerate(systems):
-                v = res[script]["systems"][s]["per_class"][lab]
-                for x, k in enumerate(("precision", "recall", "f1")):
-                    ax.bar(x + (i - 1) * 0.27, v[k], width=0.24, color=COLOR[s])
-                    ax.text(x + (i - 1) * 0.27, v[k] + 0.015, f"{v[k]:.2f}"[1:] if v[k] < 0.995 else "1.0", ha="center", fontsize=8)
-            ax.set_xticks(range(3), ["Precision", "Recall", "F1"])
-            ax.set_xlabel(f"{lab}, {SCRIPT_NAME[script]}")
-            ax.set_ylim(0, 1.09)
-            ax.grid(axis="y")
-    legend_above(fig, [Patch(color=COLOR[s], label=s) for s in systems], 3, 0.9)
-    fig.subplots_adjust(wspace=0.08, hspace=0.42)
-    save(fig, "results_labels")
-
-
-def step_gains(res):
-    fig, axes = per_script(3.3, sharey=True)
-    for script, ax in axes.items():
-        s = res[script]["systems"]
-        keys = ["BiLSTM"] + [k for k in s if k.startswith("Step")] + ["BiLSTM + Grammar"]
-        names = ["case", "part of speech", "dependency label", "tense", "person", "gender", "number", "mood", "lemma"]
-        acc = [100 * s[k]["word_accuracy"]["mean"] for k in keys]
-        for y, name in enumerate(names):
-            v = acc[y + 1] - acc[y]
-            ax.barh(y, v, color=ORANGE if v > 0 else "#b9b9b4", height=0.6)
-            ax.text(max(v, 0) + 0.12, y, f"{v:+.2f}", va="center", fontsize=9.5)
-        ax.axvline(0, color=MUTED, lw=1)
-        ax.set_yticks(range(9), names)
-        ax.set_xlim(-0.9, 7.4)
-        ax.set_xlabel(f"Change in word accuracy (points), {SCRIPT_NAME[script]}")
-        ax.grid(axis="x")
-        ax.spines["left"].set_visible(False)
-    axes["iast"].invert_yaxis()
-    fig.subplots_adjust(wspace=0.06)
-    save(fig, "results_step_gains")
-
-
 def syntax_where_annotated(_):
     fig, ax = plt.subplots(figsize=(7.8, 2.3))
     for script, dy, color in (("iast", -0.14, DARK), ("deva", 0.14, LIGHT)):
@@ -534,40 +390,6 @@ def syllables(res):
     save(fig, "errors_word_length")
 
 
-def books(res):
-    fig, axes = per_script(3.1, sharey=True)
-    for script, ax in axes.items():
-        g = sorted((x for x in res[script]["groups"] if x["group"] == "book"), key=lambda x: x["value"])
-        for s, c in COLOR.items():
-            ax.plot(range(1, 11), [100 * x["accuracy"][s] for x in g], color=c, lw=2, marker="o", ms=5)
-        ax.set_xticks(range(1, 11))
-        ax.set_xlabel(f"Book, {SCRIPT_NAME[script]}")
-        ax.set_ylim(0, 102)
-        ax.grid(axis="y")
-    axes["iast"].set_ylabel("Word accuracy (%)")
-    legend_above(fig, [Patch(color=c, label=s) for s, c in COLOR.items()], 4, 0.92)
-    fig.subplots_adjust(wspace=0.06)
-    save(fig, "errors_books")
-
-
-def wrong_per_verse(res):
-    fig, axes = per_script(3.0, sharey=True)
-    systems = ("BiLSTM", "BiLSTM + Grammar", "ByT5-Sanskrit")
-    for script, ax in axes.items():
-        for i, s in enumerate(systems):
-            n = Counter()
-            for k, v in res[script]["wrong_words_per_verse"][s].items():
-                n[min(int(k), 8)] += 100 * v / res[script]["test_verses"]
-            ax.bar([k + (i - 1) * 0.28 for k in range(9)], [n[k] for k in range(9)], width=0.26, color=COLOR[s])
-        ax.set_xticks(range(9), [str(k) for k in range(8)] + ["8+"])
-        ax.set_xlabel(f"Wrong words in a verse, {SCRIPT_NAME[script]}")
-        ax.grid(axis="y")
-    axes["iast"].set_ylabel("Verses (%)")
-    legend_above(fig, [Patch(color=COLOR[s], label=s) for s in systems], 3, 0.92)
-    fig.subplots_adjust(wspace=0.06)
-    save(fig, "errors_per_verse")
-
-
 def earlier_work(res):
     """Published error rates of Rajeev P and Kulkarni (2025), Table 2, next to ours (different test data)."""
     published = {"BiLSTM-CRF": (0.2367, 0.0448, 0.3197), "ByT5 LoRA": (0.3614, 0.1042, 0.1598), "ByT5 full": (0.1023, 0.0246, 0.0685)}
@@ -592,29 +414,9 @@ def earlier_work(res):
     save(fig, "earlier_work")
 
 
-def label_weights(_):
-    """Weight of a mistake on each label in training (inverse frequency)."""
-    from vedic_accent.data import class_weights
-    from vedic_accent.text import LABELS
-    fig, axes = per_script(2.1)
-    for script, ax in axes.items():
-        w = class_weights(load_split(script, "train"), script)
-        for y, (lab, v) in enumerate(zip(LABELS[script], w)):
-            ax.barh(y, v, color=["#cfcfcf", "#d63638" if script == "iast" else BLUE, "#6a4ce2"][y], height=0.6)
-            ax.text(v * 1.02 + max(w) * 0.01, y, f"{v:.2f}", va="center")
-        ax.set_yticks(range(3), LABELS[script])
-        ax.invert_yaxis()
-        ax.set_xlim(0, max(w) * 1.17)
-        ax.set_xlabel(f"Weight of a mistake, {SCRIPT_NAME[script]}")
-        ax.grid(axis="x")
-        ax.spines["left"].set_visible(False)
-    fig.subplots_adjust(wspace=0.25)
-    save(fig, "training_label_weights")
-
-
-FIGURES = [label_shares, hymn_split, training_curves, main_comparison, ablation, differences, confusion, groups, error_types, grammar_removed,
-           verse_lengths, alignment_quality, grammar_coverage, accent_position, word_forms, all_scores, bootstrap, label_scores, step_gains,
-           syntax_where_annotated, syllables, books, wrong_per_verse, earlier_work, label_weights]
+FIGURES = [label_shares, hymn_split, training_curves, main_comparison, ablation, differences, confusion,
+           groups, error_types, grammar_removed, grammar_coverage, accent_position, syntax_where_annotated, syllables,
+           earlier_work]
 
 
 def main():
